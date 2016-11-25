@@ -12,21 +12,36 @@ Ce document explique l'intérêt et l'importance de la revue de code.
 https://yalantis.com/blog/code-review-via-gitlab-merge-requests-code-review-must/
 Quand le commit n'est pas accepté il faut re faire son commit
 Voici un exemple de notre première revue de code !1
-Separer un commit en plusieurs commit
+Séparer un commit en plusieurs commit
 La commande Rebase permet de placer la branche sur laquelle on se trouve après les dernières modifications de la branch master. Le -i fait que c'est interactif.
-git rebase -i origin/master
+
+`git rebase -i origin/master`
+
 ça ouvre un VI, on va mettre "e" (pour edit) au lieu de "pick". Pour quitter et sauvegarder dans VI :wq
 Pour annuler le dernier commit
-git reset HEAD^
+
+`git reset HEAD`
+
 Pour ajouter les modification à commit ( stage ) ; de façon interactive
-git add -p
+
+`git add -p`
+
 Pour mettre de côté (sur la pile de stash) les modification qu'on ne va pas commit ; mais garder l'idex (les modification à commit)
-git stash --keep-index
+
+`git stash --keep-index`
+
 Premier commit
-git commit
+
+`git commit`
+
 Pour récupérer les modifications de la pile de stash
-git stash pop
+
+`git stash pop`
+
 Second commit
-git commit
+
+`git commit`
+
 Pour pousser les nouvelles modification
-git push -f origin ma_branche
+
+`git push -f origin ma_branche`
