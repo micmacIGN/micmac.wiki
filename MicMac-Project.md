@@ -1,5 +1,4 @@
-## MicMac 
-is a free open-source (Cecill-B licence) photogrammetric software for 3D reconstruction. Initially it developed with the objective to serve needs of the experts and researchers, over the course of time and the growing interest of adjacent domains (e.g. architecture, archeology, forestry etc.), it has become a tool for non-expert users too.  
+**MicMac** is a free open-source (Cecill-B licence) photogrammetric software for 3D reconstruction. Initially it developed with the objective to serve needs of the experts and researchers, over the course of time and the growing interest of adjacent domains (e.g. architecture, archeology, forestry etc.), it has become a tool for non-expert users too.  
 
 
 MicMac, as a photogrammetric tool, stresses the metrological aspect of the reconstruction problem, and provides tools typically unavailable in existing software alternatives, for instance:
