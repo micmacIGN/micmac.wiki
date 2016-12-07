@@ -1,6 +1,6 @@
--------
-## English version (version française au-dessous)
-------- 
+***
+English version (version française au-dessous)
+***
 
 # Contributing to MicMac, best practices:
 
@@ -70,9 +70,9 @@ To push the local commits of a branch towards the server:
 `git push origin branch_name`
 
 
--------
-## Version française
--------
+***
+Version française
+***
 
 # Pour contribuer au projet MicMac il est recommandé de suivre la procédure ci-dessous:
 
