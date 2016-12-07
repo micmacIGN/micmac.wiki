@@ -2,11 +2,11 @@
 ## English version (version française au-dessous)
 ------- 
 
-# Contributing to the MicMac project, best practices:
+# Contributing to MicMac, best practices:
 
 1. Create an “issue” or add a comment to an existing “issue” before submitting any modifications to the MicMac source code.
 2. Create a branch dedicated to the developments of a created “issue”: developers with the necessary rights can create a branch within the respository https://github.com/micmacIGN/micmac.git; others are asked to create a fork within their gitHub respositories (e.g. https://github.com/gmaillet/micmac.git)
-3. During the development stage it is suggested that the contributor's branch is synchronized with the master branch of the official repository (https://github.com/micmacIGN/micmac.git) on a regular basis
+3. During the development stage it is suggested that the contributor's branch is synchronized with the master branch of the official repository (https://github.com/micmacIGN/micmac.git) **on a regular basis**.
 
 4. If the development is long and complex it is suggested that the contributor reports his/her progress using its corresponding “issue” ; as you develop your code, you are advised to discuss/ask other developers for validation of the chosen techniques/methods. It will simplify further code revision process and its integration in the official branch.
 
