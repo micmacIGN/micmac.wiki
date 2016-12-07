@@ -26,13 +26,9 @@ Pour lister toutes les branches (y compris celles du serveur): `git branch -a`
 `git commit -am "My feature is ready"`
 
 Cette commande va mettre dans le commit toutes les modifications en cours sur des fichiers déjà versionnés. Si on souhaite choisir les modifications à mettre dans le commit il faut procéder en deux étapes:
-D'abord on choisit les fichiers à pousser dans le prochain commit
+* D'abord on choisit les fichiers à pousser dans le prochain commit: `git add liste_de_fichier`
 
-`git add liste_de_fichier`
-
-Puis, lorsque tous les fichiers ont été sélectionnés avec une ou plusieurs commandes add, on peut créer le commit:
-
-`git commit -m "Mon commentaire"`
+* Puis, lorsque tous les fichiers ont été sélectionnés avec une ou plusieurs commandes add, on peut créer le commit: `git commit -m "Mon commentaire"`
 
 ## Pour se synchroniser avec un ou plusieurs serveurs distants
 Git conserve la trace du dépôt distant cloné, il est appelé "origin", on peut vérifier à tout moment la liste des dépôts distants avec la commande:
