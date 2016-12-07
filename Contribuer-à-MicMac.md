@@ -34,9 +34,12 @@ To show a list of branches (including the server branches):
 
 ## Creating a commit 
 (that is to place your modifications in the history of the local repository)
+
 `git commit -am “My feature is ready”`
 
-This command will place in the commit all the current modifications in concerning the “versioned” files (files recognized by the repository). If you wish to choose only a subset of files to go to the commit, there are two steps to proceed with, (1) choose a list of files to push in the future commit:
+This command will place in the commit all the current modifications in concerning the “versioned” files (files recognized by the repository). If you wish to choose only a subset of files to go to the commit, there are two steps to proceed with, 
+
+(1) choose a list of files to push in the future commit:
 
 `git add file_list`
 
