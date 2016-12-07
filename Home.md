@@ -1,6 +1,8 @@
-------
+***
 English version (version française au-dessous)
-------
+
+***
+
 
 # Some best practices
 https://about.gitlab.com/2016/07/27/the-11-rules-of-gitlab-flow/ http://rogerdudler.github.io/git-guide/index.fr.html
@@ -44,9 +46,9 @@ Push the new modifications:
 
 `git push -f origin my_branch`
   
-------
+***
 Version française
-------
+***
 
 # Quelques bonnes pratiques
 https://about.gitlab.com/2016/07/27/the-11-rules-of-gitlab-flow/
