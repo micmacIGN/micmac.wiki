@@ -1,6 +1,3 @@
-MMVII prog session: Sat Bundle Adj
-==================================
-
 March 2024, IGN.
 
 Supports
@@ -10,9 +7,7 @@ Supports
 
  - Compilation, command line and GUI: [MMVII_dev.pdf](https://github.com/micmacIGN/micmac/files/14614611/MMVII_dev.pdf)
 
-
  - Automatic derivation: [SerialDeriv.pdf](https://github.com/micmacIGN/micmac/files/14614598/SerialDeriv.pdf)
-
 
  - Python API presentation: [apipy_mmvii_2024-03.pdf](https://github.com/micmacIGN/micmac/files/14614327/apipy_mmvii_2024-03.pdf)
 
