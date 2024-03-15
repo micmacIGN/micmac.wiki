@@ -1,4 +1,4 @@
-**MicMac v2** wiki page: [MMVII](MMVII)
+[**MicMac v2** wiki page](MMVII)
 
 -------------------------------
 
