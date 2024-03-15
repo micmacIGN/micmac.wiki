@@ -1,3 +1,7 @@
+**MicMac v2** wiki page: [MMVII](MMVII)
+
+-------------------------------
+
 **MicMac** is a free open-source (Cecill-B licence) photogrammetric software for 3D reconstruction. Initially it developed with the objective to serve needs of the experts and researchers, over the course of time and the growing interest of adjacent domains (e.g. architecture, archeology, forestry etc.), it has become a tool for non-expert users too.  
 
 
