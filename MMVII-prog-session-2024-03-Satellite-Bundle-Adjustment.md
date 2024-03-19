@@ -11,3 +11,4 @@ Supports
 
  - Python API presentation: [apipy_mmvii_2024-03.pdf](https://github.com/micmacIGN/micmac/files/14614327/apipy_mmvii_2024-03.pdf)
 
+ - RPC camera model and calculating automated derivatives [Uploading MMV2_Satellite-er.pdf…]()
