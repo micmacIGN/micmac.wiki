@@ -1,4 +1,6 @@
-[**MicMac v2** wiki page](MMVII)
+## MMVII moved to [https://github.com/micmac-V2/MMVII](https://github.com/micmac-V2/MMVII)
+
+[old **MicMac v2** wiki page](MMVII)
 
 -------------------------------
 
