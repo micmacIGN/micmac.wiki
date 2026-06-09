@@ -1,3 +1,5 @@
+# MMVII moved to [https://github.com/micmac-V2/MMVII](https://github.com/micmac-V2/MMVII)
+
 MicMac v2, (a.k.a **MMVII**, or **2007**), is a free open-source (Cecill-B licence) photogrammetric software for 3D reconstruction.
 
 It is currently under heavy development.
